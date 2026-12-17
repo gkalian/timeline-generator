@@ -9,16 +9,8 @@ A simple timeline chart generator built using the **Apex Chart** and **Vuepic/vu
 
 **Plans to do**:
 
-- ~~Extract the VueDatePicker code to a separate component~~
-- ~~Improve the VueDatePicker style and update the overall app style~~
-- ~~Save input date in browser kv store~~
-- ~~Add possibility to import data from .csv file~~
-- ~~Update demo pic to actual state~~
-- ~~Add more settings for chart component~~
 - (Probably) Replace later the VueDatePicker with default [Date Input](https://vuetifyjs.com/en/components/date-inputs/) component.
 - (Probably) Add more functions for chart styling
-- ~~Add new field for text (to put title or any comment)~~
-- ~~Add colors for the text~~
 - Add legend on the chart (if possible)
 - Add copyright url in the chart picture
 
